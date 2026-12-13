@@ -108,6 +108,7 @@ Licensed under **GPL-3.0-or-later** — see [`LICENSE`](LICENSE) and [`NOTICE`](
   - **Community testers & contributors:** **Sott** (DXR 1.1 `TMin`/`rsqrt` & empty-mesh guards on `v2.1`) and everyone submitting logs, crash reports, and hardware telemetry in Fluxer & GitHub Issues.
 - **Historical MiniVI v1 (`main` archive):** `trustno1-coder/VIctory-NVIDIA`, `readmet3xt-lab/foxhound`, `Marvisak/VIctory`, `fxceless/victory-fork`, `codec-d/cool_fox`, `avatarmanz/VIctory-7900XTX`, `Belobug/VIctory-Belobug-AMD`, `HUAXIANs/VIctory-RTX`, and `DexNom/VIctory`.
 - **Bundled third-party libraries:** AMD Direct3D 12 Memory Allocator (`D3D12MA`, MIT) and Microsoft `mimalloc` (MIT).
+- 
 ---
 
 MiniXS is a strictly non-commercial, clean-room educational and interoperability research project (no donations, ads, or paid access) containing zero proprietary files, binaries, assets, or decryption keys. If any rights holder has concerns or requests removal of any material, please contact `minivi.landmine288@passmail.com` and we will comply promptly and without dispute.
